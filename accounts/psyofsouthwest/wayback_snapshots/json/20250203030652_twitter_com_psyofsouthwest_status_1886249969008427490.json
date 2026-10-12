@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "385760660",
+    "conversation_id": "1886062430008287599",
+    "created_at": "2025-02-03T03:06:52.000Z",
+    "edit_controls": {
+      "editable_until": "2025-02-03T04:06:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1886249969008427490"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1245517047146016768",
+          "start": 0,
+          "username": "Rolf72860956"
+        },
+        {
+          "end": 23,
+          "id": "896612115665911813",
+          "start": 14,
+          "username": "AMd3xCB6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1886249969008427490",
+    "in_reply_to_user_id": "1245517047146016768",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1886229937205723318",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rolf72860956 @AMd3xCB6 容易感冒，这就是练过头了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "385760660",
+        "conversation_id": "1886062430008287599",
+        "created_at": "2025-02-03T03:06:52.000Z",
+        "edit_controls": {
+          "editable_until": "2025-02-03T04:06:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1886249969008427490"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1245517047146016768",
+              "start": 0,
+              "username": "Rolf72860956"
+            },
+            {
+              "end": 23,
+              "id": "896612115665911813",
+              "start": 14,
+              "username": "AMd3xCB6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1886249969008427490",
+        "in_reply_to_user_id": "1245517047146016768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1886229937205723318",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rolf72860956 @AMd3xCB6 容易感冒，这就是练过头了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1245517047146016768",
+        "conversation_id": "1886062430008287599",
+        "created_at": "2025-02-03T01:47:16.000Z",
+        "edit_controls": {
+          "editable_until": "2025-02-03T02:47:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1886229937205723318"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "896612115665911813",
+              "start": 0,
+              "username": "AMd3xCB6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1886229937205723318",
+        "in_reply_to_user_id": "896612115665911813",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1428,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1886062430008287599",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AMd3xCB6 身边有几位合伙创业经营马拉松赛事公司的老朋友，他们自己也都是跑友，所有人都有腿部疾病，其中一位研究运动创伤出身的年轻人去年心脏问题猝死了，除了他们都比较瘦，都容易感冒，真没看出比我这个不运动的身体状况强在哪里。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "不定期发布自杀干预的内容，联系可发送邮件至：psyofsouthwest@proton.me",
+        "id": "385760660",
+        "location": "赫歇城中区圣武巷33号",
+        "name": "東北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1867158911763009536/sYBDr6nZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1282,
+          "following_count": 3032,
+          "like_count": 23718,
+          "listed_count": 4,
+          "media_count": 289,
+          "tweet_count": 9590
+        },
+        "username": "psyofsouthwest",
+        "verified": false
+      },
+      {
+        "created_at": "2020-04-02T01:03:20.000Z",
+        "description": "",
+        "id": "1245517047146016768",
+        "location": "NewYork",
+        "name": "Rolf",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1711563566673985536/fi0qsBSd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 345,
+          "like_count": 36412,
+          "listed_count": 2,
+          "media_count": 61,
+          "tweet_count": 9432
+        },
+        "username": "Rolf72860956",
+        "verified": false
+      },
+      {
+        "created_at": "2017-08-13T05:59:21.000Z",
+        "description": "Husband, with 2 cats. DevOps & Infra.",
+        "id": "896612115665911813",
+        "location": "Sumida-ku, Tokyo",
+        "name": "F.viK",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1846932508929413120/APCm1a3I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4541,
+          "following_count": 684,
+          "like_count": 7299,
+          "listed_count": 26,
+          "media_count": 548,
+          "tweet_count": 3721
+        },
+        "username": "AMd3xCB6",
+        "verified": false
+      }
+    ]
+  }
+}

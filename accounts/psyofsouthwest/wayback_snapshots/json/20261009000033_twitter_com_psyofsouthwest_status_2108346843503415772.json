@@ -1,0 +1,399 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108227413234929664"
+      ],
+      "media_source_tweet_id": [
+        "2108227417970266261"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1537182142450372608",
+          "name": "AI image generation"
+        }
+      }
+    ],
+    "conversation_id": "2108346843503415772",
+    "created_at": "2026-10-09T00:00:33.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T01:00:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108346843503415772"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 78,
+          "start": 73,
+          "tag": "doro"
+        },
+        {
+          "end": 85,
+          "start": 79,
+          "tag": "aiart"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2019285153517105152",
+          "start": 3,
+          "username": "my_doro_s2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vOew4cmblM",
+          "end": 109,
+          "expanded_url": "https://x.com/my_doro_s2/status/2108227417970266261/photo/1",
+          "media_key": "3_2108227413234929664",
+          "start": 86,
+          "url": "https://t.co/vOew4cmblM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108346843503415772",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2108227413234929664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 51
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108227417970266261",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @my_doro_s2: Doro and Pinne’s Reunion\n\nThey’re together forever now.\n\n#doro #aiart https://t.co/vOew4cmblM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2108227413234929664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHtqZeb0AAXH76.jpg",
+        "width": 896
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108227413234929664"
+          ],
+          "media_source_tweet_id": [
+            "2108227417970266261"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2108346843503415772",
+        "created_at": "2026-10-09T00:00:33.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T01:00:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108346843503415772"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 78,
+              "start": 73,
+              "tag": "doro"
+            },
+            {
+              "end": 85,
+              "start": 79,
+              "tag": "aiart"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2019285153517105152",
+              "start": 3,
+              "username": "my_doro_s2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vOew4cmblM",
+              "end": 109,
+              "expanded_url": "https://x.com/my_doro_s2/status/2108227417970266261/photo/1",
+              "media_key": "3_2108227413234929664",
+              "start": 86,
+              "url": "https://t.co/vOew4cmblM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108346843503415772",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108227413234929664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 51
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108227417970266261",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @my_doro_s2: Doro and Pinne’s Reunion\n\nThey’re together forever now.\n\n#doro #aiart https://t.co/vOew4cmblM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108227413234929664"
+          ]
+        },
+        "author_id": "2019285153517105152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2108227417970266261",
+        "created_at": "2026-10-08T16:06:00.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:06:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108227417970266261"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 62,
+              "start": 57,
+              "tag": "doro"
+            },
+            {
+              "end": 69,
+              "start": 63,
+              "tag": "aiart"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vOew4cmblM",
+              "end": 93,
+              "expanded_url": "https://x.com/my_doro_s2/status/2108227417970266261/photo/1",
+              "media_key": "3_2108227413234929664",
+              "start": 70,
+              "url": "https://t.co/vOew4cmblM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108227417970266261",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108227413234929664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 2166,
+          "like_count": 384,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 51
+        },
+        "reply_settings": "everyone",
+        "text": "Doro and Pinne’s Reunion\n\nThey’re together forever now.\n\n#doro #aiart https://t.co/vOew4cmblM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2108346843503415772",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1656,
+          "following_count": 5030,
+          "like_count": 154321,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15796
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-05T05:41:28.000Z",
+        "description": "Creating AI images of Doro.🩵LOVE DORO🩵\n\nThis account is solely for personal hobbies and will never be used for commercial purposes.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/my_doro_s2?igs…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/my_doro_s2?igsh=MWllbGIyYXNpcm96bg==",
+                "start": 0,
+                "url": "https://t.co/JlQVibrnBv"
+              }
+            ]
+          }
+        },
+        "id": "2019285153517105152",
+        "is_identity_verified": false,
+        "location": "msga",
+        "most_recent_tweet_id": "2108227417970266261",
+        "name": "TisYu",
+        "pinned_tweet_id": "2047427214074163542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019285153517105152/1771637023",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086568964646387712/SqkCqcr-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1554,
+          "following_count": 121,
+          "like_count": 8230,
+          "listed_count": 4,
+          "media_count": 536,
+          "tweet_count": 798
+        },
+        "url": "https://t.co/JlQVibrnBv",
+        "username": "my_doro_s2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

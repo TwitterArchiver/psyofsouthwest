@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106375558338920448"
+      ],
+      "media_source_tweet_id": [
+        "2106375566278754495"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1431391913815408642",
+          "name": "Chiikawa"
+        }
+      },
+      {
+        "domain": {
+          "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+          "id": "122",
+          "name": "Fictional Character"
+        },
+        "entity": {
+          "id": "1431391913815408642",
+          "name": "Chiikawa"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1431391913815408642",
+          "name": "Chiikawa"
+        }
+      }
+    ],
+    "conversation_id": "2106728570106139039",
+    "created_at": "2026-10-04T12:50:06.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T13:50:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106728570106139039"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 31,
+          "tag": "doro"
+        },
+        {
+          "end": 42,
+          "start": 37,
+          "tag": "ちいかわ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "952222461042421760",
+          "start": 3,
+          "username": "narerucca"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/owy8RVzkea",
+          "end": 66,
+          "expanded_url": "https://x.com/narerucca/status/2106375566278754495/photo/1",
+          "media_key": "3_2106375558338920448",
+          "start": 43,
+          "url": "https://t.co/owy8RVzkea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106728570106139039",
+    "lang": "it",
+    "media_metadata": [
+      {
+        "media_key": "3_2106375558338920448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 90
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106375566278754495",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @narerucca: Doro and Usagi!\n#doro #ちいかわ https://t.co/owy8RVzkea"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_2106375558338920448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtZaQZbQAAfGQh.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106375558338920448"
+          ],
+          "media_source_tweet_id": [
+            "2106375566278754495"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          }
+        ],
+        "conversation_id": "2106728570106139039",
+        "created_at": "2026-10-04T12:50:06.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:50:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106728570106139039"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 31,
+              "tag": "doro"
+            },
+            {
+              "end": 42,
+              "start": 37,
+              "tag": "ちいかわ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "952222461042421760",
+              "start": 3,
+              "username": "narerucca"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/owy8RVzkea",
+              "end": 66,
+              "expanded_url": "https://x.com/narerucca/status/2106375566278754495/photo/1",
+              "media_key": "3_2106375558338920448",
+              "start": 43,
+              "url": "https://t.co/owy8RVzkea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106728570106139039",
+        "lang": "it",
+        "media_metadata": [
+          {
+            "media_key": "3_2106375558338920448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 90
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106375566278754495",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @narerucca: Doro and Usagi!\n#doro #ちいかわ https://t.co/owy8RVzkea"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106375558338920448"
+          ]
+        },
+        "author_id": "952222461042421760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A person or other being in a narrative work of art, like Tom Sawyer or Jon Snow",
+              "id": "122",
+              "name": "Fictional Character"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1431391913815408642",
+              "name": "Chiikawa"
+            }
+          }
+        ],
+        "conversation_id": "2106375566278754495",
+        "created_at": "2026-10-03T13:27:24.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T14:27:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106375566278754495"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 16,
+              "tag": "doro"
+            },
+            {
+              "end": 27,
+              "start": 22,
+              "tag": "ちいかわ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/owy8RVzkea",
+              "end": 51,
+              "expanded_url": "https://x.com/narerucca/status/2106375566278754495/photo/1",
+              "media_key": "3_2106375558338920448",
+              "start": 28,
+              "url": "https://t.co/owy8RVzkea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106375566278754495",
+        "lang": "it",
+        "media_metadata": [
+          {
+            "media_key": "3_2106375558338920448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 2893,
+          "like_count": 421,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "Doro and Usagi!\n#doro #ちいかわ https://t.co/owy8RVzkea"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2106728570106139039",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1661,
+          "following_count": 5028,
+          "like_count": 153521,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15777
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-13T16:55:00.000Z",
+        "description": "Comms OPEN: https://t.co/QXndCHhGyR // Support me https://t.co/MSuD1UkZdf 🌸 // EN🆗/日本語勉強中 // 🚫Unauthorized use, reproduction, AI, and NFT is prohibited.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "vgen.co/narerucca",
+                "end": 35,
+                "expanded_url": "http://vgen.co/narerucca",
+                "start": 12,
+                "url": "https://t.co/QXndCHhGyR"
+              },
+              {
+                "display_url": "ko-fi.com/narerucca",
+                "end": 73,
+                "expanded_url": "https://ko-fi.com/narerucca",
+                "start": 50,
+                "url": "https://t.co/MSuD1UkZdf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/narerucca",
+                "end": 23,
+                "expanded_url": "http://vgen.co/narerucca",
+                "start": 0,
+                "url": "https://t.co/QXndCHh8Jj"
+              }
+            ]
+          }
+        },
+        "id": "952222461042421760",
+        "is_identity_verified": false,
+        "location": "無断転載、無断使用、Al学習禁止",
+        "most_recent_tweet_id": "2106667882755346935",
+        "name": "rucca | comms open!",
+        "pinned_tweet_id": "2101510364655681586",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/952222461042421760/1773851409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1936333814458138624/PTkbnOmk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1930,
+          "following_count": 325,
+          "like_count": 87841,
+          "listed_count": 11,
+          "media_count": 503,
+          "tweet_count": 5777
+        },
+        "url": "https://t.co/QXndCHh8Jj",
+        "username": "narerucca",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
