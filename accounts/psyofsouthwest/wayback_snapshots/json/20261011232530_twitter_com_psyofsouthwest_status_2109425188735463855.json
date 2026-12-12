@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "385760660",
+    "conversation_id": "2109425188735463855",
+    "created_at": "2026-10-11T23:25:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T00:25:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109425188735463855"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1504066472523579394",
+          "start": 3,
+          "username": "wolski_jaros"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109425188735463855",
+    "lang": "pl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4568
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109356286781366646",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wolski_jaros: Zderusyfikowany internet (ukraińskie trafienia w centra Yandexa) nagle objawia cuda w socjalach: poparcie dla AfD w socja…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 616,
+        "media_key": "3_2109355350809812993",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUXvhAYWoAE3Kbf.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "385760660",
+        "conversation_id": "2109425188735463855",
+        "created_at": "2026-10-11T23:25:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T00:25:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109425188735463855"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1504066472523579394",
+              "start": 3,
+              "username": "wolski_jaros"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109425188735463855",
+        "lang": "pl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4568
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109356286781366646",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wolski_jaros: Zderusyfikowany internet (ukraińskie trafienia w centra Yandexa) nagle objawia cuda w socjalach: poparcie dla AfD w socja…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109355350809812993"
+          ]
+        },
+        "author_id": "1504066472523579394",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2109356286781366646",
+        "created_at": "2026-10-11T18:51:43.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T19:51:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109356286781366646"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zi4rwqNR9I",
+              "end": 303,
+              "expanded_url": "https://x.com/wolski_jaros/status/2109356286781366646/photo/1",
+              "media_key": "3_2109355350809812993",
+              "start": 280,
+              "url": "https://t.co/zi4rwqNR9I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109356286781366646",
+        "lang": "pl",
+        "media_metadata": [
+          {
+            "media_key": "3_2109355350809812993"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Zderusyfikowany internet (ukraińskie trafienia w centra Yandexa) nagle objawia cuda w socjalach: poparcie dla AfD w socjalmediach spadło o 56%. Mniej \"polskich\" kont szczujących na Ukraińców, mniej \"ukraińskich\" szczujących na Polaków, poparcie w sieci dla MAGA gwałtownie spadło :))) \nCzekam na dalsze mierzalne wyniki nagłych spadków poparcia dla Gaśniczakokacapów, AfD, Trumpa itp."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1632,
+          "impression_count": 417099,
+          "like_count": 19871,
+          "quote_count": 354,
+          "reply_count": 544,
+          "retweet_count": 4568
+        },
+        "reply_settings": "everyone",
+        "text": "Zderusyfikowany internet (ukraińskie trafienia w centra Yandexa) nagle objawia cuda w socjalach: poparcie dla AfD w socjalmediach spadło o 56%. Mniej \"polskich\" kont szczujących na Ukraińców, mniej \"ukraińskich\" szczujących na Polaków, poparcie w sieci dla MAGA gwałtownie spadło https://t.co/zi4rwqNR9I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2109425188735463855",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1647,
+          "following_count": 5035,
+          "like_count": 154855,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15803
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-16T12:06:30.000Z",
+        "description": "DEFENCE CHANNEL - dawniej Wolski o Wojnie",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wolskiowojnie.pl/o-autorze/",
+                "end": 23,
+                "expanded_url": "https://wolskiowojnie.pl/o-autorze/",
+                "start": 0,
+                "url": "https://t.co/U2IMj6xXkc"
+              }
+            ]
+          }
+        },
+        "id": "1504066472523579394",
+        "is_identity_verified": true,
+        "location": "Wrocław ",
+        "most_recent_tweet_id": "2109356286781366646",
+        "name": "Jarosław Wolski",
+        "pinned_tweet_id": "1612157073847984128",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1504066472523579394/1770021236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101003751699955713/bEciBeL2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311209,
+          "following_count": 386,
+          "like_count": 13948,
+          "listed_count": 1417,
+          "media_count": 7321,
+          "tweet_count": 30684
+        },
+        "url": "https://t.co/U2IMj6xXkc",
+        "username": "wolski_jaros",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

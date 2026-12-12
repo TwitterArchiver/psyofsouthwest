@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124081231474401280"
+      ],
+      "media_source_tweet_id": [
+        "2124081254866051436"
+      ]
+    },
+    "author_id": "385760660",
+    "conversation_id": "2124640839737499967",
+    "created_at": "2026-11-22T23:07:04.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T00:07:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124640839737499967"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 20,
+          "tag": "DailyLifeWithDoro"
+        },
+        {
+          "end": 44,
+          "start": 39,
+          "tag": "doro"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2008327866656976896",
+          "start": 3,
+          "username": "killlllz147346"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VUtYonxORp",
+          "end": 68,
+          "expanded_url": "https://x.com/killlllz147346/status/2124081254866051436/video/1",
+          "media_key": "13_2124081231474401280",
+          "start": 45,
+          "url": "https://t.co/VUtYonxORp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124640839737499967",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2124081231474401280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124081254866051436",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @killlllz147346: #DailyLifeWithDoro #doro https://t.co/VUtYonxORp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10100,
+        "height": 836,
+        "media_key": "13_2124081231474401280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124081231474401280/img/8OOR-Uv_2j1scJUR.jpg",
+        "public_metrics": {
+          "view_count": 4268
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124081231474401280/vid/avc1/320x556/DNj5rE9Pc3-vUc6l.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124081231474401280/vid/avc1/480x836/GsHD2smL1ZSKg_xe.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124081231474401280/pl/lBtt--AgyfTDc4g-.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124081231474401280"
+          ],
+          "media_source_tweet_id": [
+            "2124081254866051436"
+          ]
+        },
+        "author_id": "385760660",
+        "conversation_id": "2124640839737499967",
+        "created_at": "2026-11-22T23:07:04.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T00:07:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124640839737499967"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 20,
+              "tag": "DailyLifeWithDoro"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "doro"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2008327866656976896",
+              "start": 3,
+              "username": "killlllz147346"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VUtYonxORp",
+              "end": 68,
+              "expanded_url": "https://x.com/killlllz147346/status/2124081254866051436/video/1",
+              "media_key": "13_2124081231474401280",
+              "start": 45,
+              "url": "https://t.co/VUtYonxORp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124640839737499967",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2124081231474401280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124081254866051436",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @killlllz147346: #DailyLifeWithDoro #doro https://t.co/VUtYonxORp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124081231474401280"
+          ]
+        },
+        "author_id": "2008327866656976896",
+        "conversation_id": "2124081254866051436",
+        "created_at": "2026-11-21T10:03:29.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:03:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124081254866051436"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 0,
+              "tag": "DailyLifeWithDoro"
+            },
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "doro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VUtYonxORp",
+              "end": 48,
+              "expanded_url": "https://x.com/killlllz147346/status/2124081254866051436/video/1",
+              "media_key": "13_2124081231474401280",
+              "start": 25,
+              "url": "https://t.co/VUtYonxORp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124081254866051436",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2124081231474401280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 197,
+          "impression_count": 10375,
+          "like_count": 1001,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "#DailyLifeWithDoro #doro https://t.co/VUtYonxORp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2124640839737499967",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1638,
+          "following_count": 5019,
+          "like_count": 157108,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15839
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-06T00:01:23.000Z",
+        "description": "",
+        "id": "2008327866656976896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124149648868917746",
+        "name": "likkkkkx",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008327866656976896/1768868551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008328053987196928/ViuZkLzw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1162,
+          "following_count": 32,
+          "like_count": 2012,
+          "listed_count": 8,
+          "media_count": 385,
+          "tweet_count": 731
+        },
+        "url": "",
+        "username": "killlllz147346",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

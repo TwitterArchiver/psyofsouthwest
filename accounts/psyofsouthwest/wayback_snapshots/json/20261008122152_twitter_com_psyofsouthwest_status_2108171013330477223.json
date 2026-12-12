@@ -1,0 +1,396 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108000384711290880"
+      ],
+      "media_source_tweet_id": [
+        "2108000651594940751"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Pudding",
+          "id": "864561121675563008",
+          "name": "Pudding"
+        }
+      }
+    ],
+    "conversation_id": "2108171013330477223",
+    "created_at": "2026-10-08T12:21:52.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T13:21:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108171013330477223"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 68,
+          "start": 62,
+          "tag": "NIKKE"
+        },
+        {
+          "end": 74,
+          "start": 69,
+          "tag": "Doro"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1709501913832820736",
+          "start": 3,
+          "username": "neko_kyo_1030"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FUXwZweSYa",
+          "end": 98,
+          "expanded_url": "https://x.com/neko_kyo_1030/status/2108000651594940751/photo/1",
+          "media_key": "3_2108000384711290880",
+          "start": 75,
+          "url": "https://t.co/FUXwZweSYa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108171013330477223",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108000384711290880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 200
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108000651594940751",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @neko_kyo_1030: Doroはペットのカブトムシをうっかり踏んじゃって、ブチギレられてしまったようです✨\n#NIKKE #Doro https://t.co/FUXwZweSYa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 563,
+        "media_key": "3_2108000384711290880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUEfLmUacAAy32q.jpg",
+        "width": 563
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108000384711290880"
+          ],
+          "media_source_tweet_id": [
+            "2108000651594940751"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pudding",
+              "id": "864561121675563008",
+              "name": "Pudding"
+            }
+          }
+        ],
+        "conversation_id": "2108171013330477223",
+        "created_at": "2026-10-08T12:21:52.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T13:21:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108171013330477223"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 68,
+              "start": 62,
+              "tag": "NIKKE"
+            },
+            {
+              "end": 74,
+              "start": 69,
+              "tag": "Doro"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1709501913832820736",
+              "start": 3,
+              "username": "neko_kyo_1030"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FUXwZweSYa",
+              "end": 98,
+              "expanded_url": "https://x.com/neko_kyo_1030/status/2108000651594940751/photo/1",
+              "media_key": "3_2108000384711290880",
+              "start": 75,
+              "url": "https://t.co/FUXwZweSYa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108171013330477223",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108000384711290880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 200
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108000651594940751",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @neko_kyo_1030: Doroはペットのカブトムシをうっかり踏んじゃって、ブチギレられてしまったようです✨\n#NIKKE #Doro https://t.co/FUXwZweSYa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108000384711290880"
+          ]
+        },
+        "author_id": "1709501913832820736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Pudding",
+              "id": "864561121675563008",
+              "name": "Pudding"
+            }
+          }
+        ],
+        "conversation_id": "2108000651594940751",
+        "created_at": "2026-10-08T01:04:54.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T02:04:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108000651594940751"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 49,
+              "start": 43,
+              "tag": "NIKKE"
+            },
+            {
+              "end": 55,
+              "start": 50,
+              "tag": "Doro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FUXwZweSYa",
+              "end": 79,
+              "expanded_url": "https://x.com/neko_kyo_1030/status/2108000651594940751/photo/1",
+              "media_key": "3_2108000384711290880",
+              "start": 56,
+              "url": "https://t.co/FUXwZweSYa"
+            },
+            {
+              "display_url": "x.com/neko_kyo_1030/…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/neko_kyo_1030/status/2103806191243837481",
+              "start": 80,
+              "url": "https://t.co/SZjNXiVDY0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108000651594940751",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108000384711290880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 114,
+          "impression_count": 10104,
+          "like_count": 1519,
+          "quote_count": 3,
+          "reply_count": 23,
+          "retweet_count": 200
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103806191243837481",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Doroはペットのカブトムシをうっかり踏んじゃって、ブチギレられてしまったようです✨\n#NIKKE #Doro https://t.co/FUXwZweSYa https://t.co/SZjNXiVDY0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2108171013330477223",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1659,
+          "following_count": 5030,
+          "like_count": 154125,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15795
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-04T09:35:03.000Z",
+        "description": "NIKKEとポケモンが大好きな姉弟\n保護猫の姿をした猫型ラプチャー4匹にアジトを侵攻されてます。\n\nBOOTH→https://t.co/vNPmqB3Kum\nSkeb→https://t.co/xXXt7jJ7MR\n猫アカウント→https://t.co/7x6P8cuFPO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "neko-kyo-1030.booth.pm",
+                "end": 79,
+                "expanded_url": "https://neko-kyo-1030.booth.pm/",
+                "start": 56,
+                "url": "https://t.co/vNPmqB3Kum"
+              },
+              {
+                "display_url": "skeb.jp/@neko_kyo_1030",
+                "end": 108,
+                "expanded_url": "https://skeb.jp/@neko_kyo_1030",
+                "start": 85,
+                "url": "https://t.co/xXXt7jJ7MR"
+              },
+              {
+                "display_url": "x.com/neko_kyo_house",
+                "end": 139,
+                "expanded_url": "https://x.com/neko_kyo_house",
+                "start": 116,
+                "url": "https://t.co/7x6P8cuFPO"
+              }
+            ]
+          }
+        },
+        "id": "1709501913832820736",
+        "is_identity_verified": false,
+        "location": "ソルジャーE.Gのゴーグルの中",
+        "most_recent_tweet_id": "2108000651594940751",
+        "name": "ネコーキョー🦖🐋",
+        "pinned_tweet_id": "2008490293885333703",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1709501913832820736/1782544657",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1718843006953127936/FFiNlVV6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6879,
+          "following_count": 636,
+          "like_count": 54138,
+          "listed_count": 34,
+          "media_count": 813,
+          "tweet_count": 6846
+        },
+        "url": "",
+        "username": "neko_kyo_1030",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2096152071733194752",
+        "3_2096152071724752896",
+        "3_2096152071737315328",
+        "3_2096152071728975872"
+      ],
+      "media_source_tweet_id": [
+        "2096152082994913361",
+        "2096152082994913361",
+        "2096152082994913361",
+        "2096152082994913361"
+      ]
+    },
+    "author_id": "385760660",
+    "conversation_id": "2096227483133632563",
+    "created_at": "2026-09-05T13:22:32.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-05T14:22:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2096227483133632563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1919761076264304641",
+          "start": 3,
+          "username": "newxiaoshaye"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/senajezWmx",
+          "end": 56,
+          "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+          "media_key": "3_2096152071733194752",
+          "start": 33,
+          "url": "https://t.co/senajezWmx"
+        },
+        {
+          "display_url": "pic.x.com/senajezWmx",
+          "end": 56,
+          "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+          "media_key": "3_2096152071724752896",
+          "start": 33,
+          "url": "https://t.co/senajezWmx"
+        },
+        {
+          "display_url": "pic.x.com/senajezWmx",
+          "end": 56,
+          "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+          "media_key": "3_2096152071737315328",
+          "start": 33,
+          "url": "https://t.co/senajezWmx"
+        },
+        {
+          "display_url": "pic.x.com/senajezWmx",
+          "end": 56,
+          "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+          "media_key": "3_2096152071728975872",
+          "start": 33,
+          "url": "https://t.co/senajezWmx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2096227483133632563",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2096152071733194752"
+      },
+      {
+        "media_key": "3_2096152071724752896"
+      },
+      {
+        "media_key": "3_2096152071737315328"
+      },
+      {
+        "media_key": "3_2096152071728975872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096152082994913361",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @newxiaoshaye: 到处走走感觉还挺有氛围感的（ https://t.co/senajezWmx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2096152071733194752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRcHNA7bMAA8nyz.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2096152071724752896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRcHNA5aYAAl_6k.jpg",
+        "width": 1414
+      },
+      {
+        "height": 1541,
+        "media_key": "3_2096152071737315328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRcHNA8aEAAhfd8.jpg",
+        "width": 1216
+      },
+      {
+        "height": 1557,
+        "media_key": "3_2096152071728975872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRcHNA6a0AASWip.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2096152071733194752",
+            "3_2096152071724752896",
+            "3_2096152071737315328",
+            "3_2096152071728975872"
+          ],
+          "media_source_tweet_id": [
+            "2096152082994913361",
+            "2096152082994913361",
+            "2096152082994913361",
+            "2096152082994913361"
+          ]
+        },
+        "author_id": "385760660",
+        "conversation_id": "2096227483133632563",
+        "created_at": "2026-09-05T13:22:32.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-05T14:22:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2096227483133632563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1919761076264304641",
+              "start": 3,
+              "username": "newxiaoshaye"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 56,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071733194752",
+              "start": 33,
+              "url": "https://t.co/senajezWmx"
+            },
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 56,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071724752896",
+              "start": 33,
+              "url": "https://t.co/senajezWmx"
+            },
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 56,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071737315328",
+              "start": 33,
+              "url": "https://t.co/senajezWmx"
+            },
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 56,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071728975872",
+              "start": 33,
+              "url": "https://t.co/senajezWmx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096227483133632563",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2096152071733194752"
+          },
+          {
+            "media_key": "3_2096152071724752896"
+          },
+          {
+            "media_key": "3_2096152071737315328"
+          },
+          {
+            "media_key": "3_2096152071728975872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096152082994913361",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @newxiaoshaye: 到处走走感觉还挺有氛围感的（ https://t.co/senajezWmx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2096152071733194752",
+            "3_2096152071724752896",
+            "3_2096152071737315328",
+            "3_2096152071728975872"
+          ]
+        },
+        "author_id": "1919761076264304641",
+        "conversation_id": "2096152082994913361",
+        "created_at": "2026-09-05T08:22:55.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-05T09:22:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096152082994913361"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 38,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071733194752",
+              "start": 15,
+              "url": "https://t.co/senajezWmx"
+            },
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 38,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071724752896",
+              "start": 15,
+              "url": "https://t.co/senajezWmx"
+            },
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 38,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071737315328",
+              "start": 15,
+              "url": "https://t.co/senajezWmx"
+            },
+            {
+              "display_url": "pic.x.com/senajezWmx",
+              "end": 38,
+              "expanded_url": "https://x.com/newxiaoshaye/status/2096152082994913361/photo/1",
+              "media_key": "3_2096152071728975872",
+              "start": 15,
+              "url": "https://t.co/senajezWmx"
+            },
+            {
+              "display_url": "x.com/newxiaoshaye/s…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/newxiaoshaye/status/2096139173107511393",
+              "start": 39,
+              "url": "https://t.co/AXZz5hHi4S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096152082994913361",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2096152071733194752"
+          },
+          {
+            "media_key": "3_2096152071724752896"
+          },
+          {
+            "media_key": "3_2096152071737315328"
+          },
+          {
+            "media_key": "3_2096152071728975872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 627,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096139173107511393",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "到处走走感觉还挺有氛围感的（ https://t.co/senajezWmx https://t.co/AXZz5hHi4S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2096227483133632563",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1654,
+          "following_count": 4934,
+          "like_count": 146156,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15642
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-06T14:28:37.000Z",
+        "description": "前中推少弟弟/NTE/doro/Nikke/互fo欢迎",
+        "id": "1919761076264304641",
+        "is_identity_verified": false,
+        "location": "Melbourne, Victoria",
+        "most_recent_tweet_id": "2096221384095797509",
+        "name": "Newxiaoshaoye🇨🇳",
+        "pinned_tweet_id": "2025528175124766908",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059544395989553152/n-6HeQtZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1864,
+          "following_count": 2797,
+          "like_count": 123101,
+          "listed_count": 4,
+          "media_count": 1641,
+          "tweet_count": 8743
+        },
+        "url": "",
+        "username": "newxiaoshaye",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2102404828752424960"
+      ],
+      "media_source_tweet_id": [
+        "2102404862881460508"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2102530936805961887",
+    "created_at": "2026-09-22T22:50:13.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T23:50:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102530936805961887"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 54,
+          "start": 49,
+          "tag": "DORO"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1942176974677667840",
+          "start": 3,
+          "username": "Dorowadoro"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nyMD5JDN5l",
+          "end": 78,
+          "expanded_url": "https://x.com/Dorowadoro/status/2102404862881460508/video/1",
+          "media_key": "13_2102404828752424960",
+          "start": 55,
+          "url": "https://t.co/nyMD5JDN5l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102530936805961887",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2102404828752424960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102404862881460508",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dorowadoro: Another Train Ending\nSource) 雀巢狗\n#DORO https://t.co/nyMD5JDN5l"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30132,
+        "height": 1702,
+        "media_key": "13_2102404828752424960",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2102404828752424960/img/wrfiHj8w7jE7lbAL.jpg",
+        "public_metrics": {
+          "view_count": 3906
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102404828752424960/vid/avc1/320x504/fY014kqlV3N5fNrh.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102404828752424960/vid/avc1/480x756/72ptscv0kvI31sBf.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102404828752424960/vid/avc1/720x1134/JQ1rCTwwVElcAgn4.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2102404828752424960/pl/CAEWi_UVUlIfblgN.m3u8?tag=14"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2102404828752424960"
+          ],
+          "media_source_tweet_id": [
+            "2102404862881460508"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2102530936805961887",
+        "created_at": "2026-09-22T22:50:13.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T23:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102530936805961887"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 49,
+              "tag": "DORO"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1942176974677667840",
+              "start": 3,
+              "username": "Dorowadoro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nyMD5JDN5l",
+              "end": 78,
+              "expanded_url": "https://x.com/Dorowadoro/status/2102404862881460508/video/1",
+              "media_key": "13_2102404828752424960",
+              "start": 55,
+              "url": "https://t.co/nyMD5JDN5l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102530936805961887",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2102404828752424960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102404862881460508",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dorowadoro: Another Train Ending\nSource) 雀巢狗\n#DORO https://t.co/nyMD5JDN5l"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2102404828752424960"
+          ]
+        },
+        "author_id": "1942176974677667840",
+        "conversation_id": "2102404862881460508",
+        "created_at": "2026-09-22T14:29:14.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T15:29:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102404862881460508"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 33,
+              "tag": "DORO"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nyMD5JDN5l",
+              "end": 62,
+              "expanded_url": "https://x.com/Dorowadoro/status/2102404862881460508/video/1",
+              "media_key": "13_2102404828752424960",
+              "start": 39,
+              "url": "https://t.co/nyMD5JDN5l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102404862881460508",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2102404828752424960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 168,
+          "impression_count": 7028,
+          "like_count": 668,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "Another Train Ending\nSource) 雀巢狗\n#DORO https://t.co/nyMD5JDN5l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2102530936805961887",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1665,
+          "following_count": 5032,
+          "like_count": 152099,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15737
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T11:00:54.000Z",
+        "description": "Not the original creator of posts(art, video, mods) ⚠️\nMake Doro Great Again 👑",
+        "id": "1942176974677667840",
+        "is_identity_verified": false,
+        "location": "🇰🇷",
+        "most_recent_tweet_id": "2102440997640958318",
+        "name": "DORO❤️",
+        "pinned_tweet_id": "2095371544214274429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942176974677667840/1763033946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998659689446567936/-ULjIV-G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7827,
+          "following_count": 446,
+          "like_count": 36170,
+          "listed_count": 28,
+          "media_count": 4281,
+          "tweet_count": 13740
+        },
+        "url": "",
+        "username": "Dorowadoro",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1471629300579241986",
+          "name": "Blender"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1273386679273807873",
+          "name": "3D animation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1471629300579241986",
+          "name": "Blender"
+        }
+      }
+    ],
+    "conversation_id": "2110148778854400442",
+    "created_at": "2026-10-13T23:20:48.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T00:20:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110148778854400442"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1869683226178146304",
+          "start": 3,
+          "username": "Saccc_c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110148778854400442",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 703
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109962425512734739",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Saccc_c: 花费16天，我用 Opus 5.5 将小王子的故事制作成了3D剧情游戏\n\n结合Tripo+Blender，Opus 5.5 将小王子故事中的每一个星球变成了可探索的3D场景\n\n希望大家能支持一手，后续会开源整个游戏，以及详细制作流程\n\nWelcome…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 63400,
+        "height": 2160,
+        "media_key": "13_2109941568253927424",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109941568253927424/img/mZUBc3N5H9TqmjEJ.jpg",
+        "public_metrics": {
+          "view_count": 199470
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109941568253927424/vid/avc1/1280x720/ZkFG10_lYdABpHnh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109941568253927424/pl/Hg_JV3CXFEJx6zJM.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109941568253927424/vid/avc1/480x270/ckVu5esgH1nR-ptu.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109941568253927424/vid/avc1/3840x2160/_NUImXhsfraGu0Tb.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109941568253927424/vid/avc1/640x360/BcxSPkzKIXBFDyyO.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109941568253927424/vid/avc1/1920x1080/QNI9mG0UfjXRuci_.mp4"
+          }
+        ],
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          }
+        ],
+        "conversation_id": "2110148778854400442",
+        "created_at": "2026-10-13T23:20:48.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T00:20:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110148778854400442"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1869683226178146304",
+              "start": 3,
+              "username": "Saccc_c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110148778854400442",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 703
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109962425512734739",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Saccc_c: 花费16天，我用 Opus 5.5 将小王子的故事制作成了3D剧情游戏\n\n结合Tripo+Blender，Opus 5.5 将小王子故事中的每一个星球变成了可探索的3D场景\n\n希望大家能支持一手，后续会开源整个游戏，以及详细制作流程\n\nWelcome…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109941568253927424"
+          ]
+        },
+        "author_id": "1869683226178146304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          }
+        ],
+        "conversation_id": "2109962425512734739",
+        "created_at": "2026-10-13T11:00:18.000Z",
+        "display_text_range": [
+          0,
+          189
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T12:00:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109962425512734739"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "littleprince.dev",
+              "end": 189,
+              "expanded_url": "https://littleprince.dev/",
+              "start": 166,
+              "status": 200,
+              "title": "小王子",
+              "unwound_url": "https://littleprince.dev/",
+              "url": "https://t.co/qr4wR0jLu3"
+            },
+            {
+              "display_url": "pic.x.com/fk6mVpZvN1",
+              "end": 213,
+              "expanded_url": "https://x.com/Saccc_c/status/2109962425512734739/video/1",
+              "media_key": "13_2109941568253927424",
+              "start": 190,
+              "url": "https://t.co/fk6mVpZvN1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109962425512734739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109941568253927424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3953,
+          "impression_count": 1124122,
+          "like_count": 7278,
+          "quote_count": 310,
+          "reply_count": 643,
+          "retweet_count": 703
+        },
+        "reply_settings": "everyone",
+        "text": "花费16天，我用 Opus 5.5 将小王子的故事制作成了3D剧情游戏\n\n结合Tripo+Blender，Opus 5.5 将小王子故事中的每一个星球变成了可探索的3D场景\n\n希望大家能支持一手，后续会开源整个游戏，以及详细制作流程\n\nWelcome to The Little Prince: Across the Stars✨：https://t.co/qr4wR0jLu3 https://t.co/fk6mVpZvN1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2110148778854400442",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1647,
+          "following_count": 5035,
+          "like_count": 154252,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15802
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI ✈️ Money20/20 USA🇺🇸",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2024-12-19T09:56:52.000Z",
+        "description": "探索AI时代财富自由之路｜分享关于 AI 所探索到的一切\n欢迎探讨 AI 增长和 AI 自媒体 \n正在研究：3D AI ｜AIGC ｜Agent trading\n商务合作：📮： johnnyyin19@gmail.com| tg：@Sac_yin ｜vx: Sac_ccyin （备注来意）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 123,
+                "start": 115,
+                "username": "Sac_yin"
+              }
+            ]
+          }
+        },
+        "id": "1869683226178146304",
+        "is_identity_verified": false,
+        "location": "Singapore, SGP",
+        "most_recent_tweet_id": "2110146362335809554",
+        "name": "Sac",
+        "pinned_tweet_id": "2109962425512734739",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869683226178146304/1785208001",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081939362808520704/FwzCMH0g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38498,
+          "following_count": 3318,
+          "like_count": 6894,
+          "listed_count": 318,
+          "media_count": 524,
+          "tweet_count": 8639
+        },
+        "url": "",
+        "username": "Saccc_c",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

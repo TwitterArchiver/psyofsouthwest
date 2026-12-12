@@ -1,0 +1,472 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2103322726303768576"
+      ],
+      "media_source_tweet_id": [
+        "2103322749318090913"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2103437396603797898",
+    "created_at": "2026-09-25T10:52:09.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T11:52:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103437396603797898"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "827224720739336192",
+          "start": 3,
+          "username": "RealPresidentT"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/S3AvC7C5lN",
+          "end": 74,
+          "expanded_url": "https://x.com/RealPresidentT/status/2103322749318090913/video/1",
+          "media_key": "13_2103322726303768576",
+          "start": 51,
+          "url": "https://t.co/S3AvC7C5lN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103437396603797898",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2103322726303768576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 68
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103322749318090913",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RealPresidentT: My BFF, President Xi of China! https://t.co/S3AvC7C5lN"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14066,
+        "height": 608,
+        "media_key": "13_2103322726303768576",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103322726303768576/img/o9JwE2vf5d4WYhyx.jpg",
+        "public_metrics": {
+          "view_count": 34269
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103322726303768576/vid/avc1/478x270/P6rfR0e4A5y0nzK6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103322726303768576/vid/avc1/638x360/ah43ag-0sXltPJ5X.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103322726303768576/vid/avc1/1080x608/EDTYyntM5byzeJx2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103322726303768576/pl/18jFWqMZ-YailGvf.m3u8?v=de2"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103322726303768576"
+          ],
+          "media_source_tweet_id": [
+            "2103322749318090913"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2103437396603797898",
+        "created_at": "2026-09-25T10:52:09.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T11:52:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103437396603797898"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "827224720739336192",
+              "start": 3,
+              "username": "RealPresidentT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S3AvC7C5lN",
+              "end": 74,
+              "expanded_url": "https://x.com/RealPresidentT/status/2103322749318090913/video/1",
+              "media_key": "13_2103322726303768576",
+              "start": 51,
+              "url": "https://t.co/S3AvC7C5lN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103437396603797898",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2103322726303768576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 68
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103322749318090913",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RealPresidentT: My BFF, President Xi of China! https://t.co/S3AvC7C5lN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103322726303768576"
+          ]
+        },
+        "author_id": "827224720739336192",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2103322749318090913",
+        "created_at": "2026-09-25T03:16:35.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T04:16:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103322749318090913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S3AvC7C5lN",
+              "end": 54,
+              "expanded_url": "https://x.com/RealPresidentT/status/2103322749318090913/video/1",
+              "media_key": "13_2103322726303768576",
+              "start": 31,
+              "url": "https://t.co/S3AvC7C5lN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103322749318090913",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2103322726303768576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 108,
+          "impression_count": 60020,
+          "like_count": 624,
+          "quote_count": 19,
+          "reply_count": 90,
+          "retweet_count": 68
+        },
+        "reply_settings": "everyone",
+        "text": "My BFF, President Xi of China! https://t.co/S3AvC7C5lN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2103437396603797898",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1650,
+          "following_count": 5010,
+          "like_count": 152698,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15750
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-02-02T18:38:37.000Z",
+        "description": "I'm President of the United States. I won the popular vote by 1 billion votes. I won all 62 states. Hillary begged me to stop winning. This is PARODY",
+        "id": "827224720739336192",
+        "is_identity_verified": false,
+        "location": "Washington, DC",
+        "most_recent_tweet_id": "2103330309743767783",
+        "name": "Commentary Real President Donald J. Trump",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/827224720739336192/1486062210",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066557568835633152/zZ03eiXq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118286,
+          "following_count": 1100,
+          "like_count": 324,
+          "listed_count": 257,
+          "media_count": 781,
+          "tweet_count": 21442
+        },
+        "url": "",
+        "username": "RealPresidentT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

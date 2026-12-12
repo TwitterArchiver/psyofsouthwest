@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2097298535607844864"
+      ],
+      "media_source_tweet_id": [
+        "2097516592192278698"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2097604373622788190",
+    "created_at": "2026-09-09T08:33:48.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-09T09:33:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2097604373622788190"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 57,
+          "start": 47,
+          "tag": "seedance2"
+        },
+        {
+          "end": 63,
+          "start": 58,
+          "tag": "doro"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1238039266057261062",
+          "start": 3,
+          "username": "ZocLucis"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xUqISSx1Fd",
+          "end": 87,
+          "expanded_url": "https://x.com/ZocLucis/status/2097516592192278698/video/1",
+          "media_key": "13_2097298535607844864",
+          "start": 64,
+          "url": "https://t.co/xUqISSx1Fd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2097604373622788190",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2097298535607844864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2097516592192278698",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ZocLucis: Little Doro the lizard knight. 🦎\n#seedance2 #doro https://t.co/xUqISSx1Fd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 61124,
+        "height": 720,
+        "media_key": "13_2097298535607844864",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2097298535607844864/img/zCS0KDwnI5Vbj8hO.jpg",
+        "public_metrics": {
+          "view_count": 764
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097298535607844864/vid/avc1/480x270/uFJ0ILUgrjP19WCV.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097298535607844864/vid/avc1/640x360/QBMbVPnTCUIHBQQI.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097298535607844864/vid/avc1/1280x720/NZWYNZINJ9B6GdWk.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2097298535607844864/pl/2_0dxxl5Z_aYrSRT.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2097298535607844864"
+          ],
+          "media_source_tweet_id": [
+            "2097516592192278698"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2097604373622788190",
+        "created_at": "2026-09-09T08:33:48.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-09T09:33:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2097604373622788190"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 57,
+              "start": 47,
+              "tag": "seedance2"
+            },
+            {
+              "end": 63,
+              "start": 58,
+              "tag": "doro"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1238039266057261062",
+              "start": 3,
+              "username": "ZocLucis"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xUqISSx1Fd",
+              "end": 87,
+              "expanded_url": "https://x.com/ZocLucis/status/2097516592192278698/video/1",
+              "media_key": "13_2097298535607844864",
+              "start": 64,
+              "url": "https://t.co/xUqISSx1Fd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2097604373622788190",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2097298535607844864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097516592192278698",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ZocLucis: Little Doro the lizard knight. 🦎\n#seedance2 #doro https://t.co/xUqISSx1Fd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2097298535607844864"
+          ]
+        },
+        "author_id": "1238039266057261062",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2097516592192278698",
+        "created_at": "2026-09-09T02:45:00.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-09T03:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2097516592192278698"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 43,
+              "start": 33,
+              "tag": "seedance2"
+            },
+            {
+              "end": 49,
+              "start": 44,
+              "tag": "doro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xUqISSx1Fd",
+              "end": 73,
+              "expanded_url": "https://x.com/ZocLucis/status/2097516592192278698/video/1",
+              "media_key": "13_2097298535607844864",
+              "start": 50,
+              "url": "https://t.co/xUqISSx1Fd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2097516592192278698",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2097298535607844864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 1746,
+          "like_count": 117,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "Little Doro the lizard knight. 🦎\n#seedance2 #doro https://t.co/xUqISSx1Fd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2097604373622788190",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1668,
+          "following_count": 4984,
+          "like_count": 148100,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15666
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-12T09:49:07.000Z",
+        "description": "nothing is permanent  |  https://t.co/TASX8oy57l",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ZocLucis",
+                "end": 48,
+                "expanded_url": "https://linktr.ee/ZocLucis",
+                "start": 25,
+                "url": "https://t.co/TASX8oy57l"
+              }
+            ]
+          }
+        },
+        "id": "1238039266057261062",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2097592089769103603",
+        "name": "Lucis",
+        "pinned_tweet_id": "2089009091922579615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1238039266057261062/1707359519",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1757695084206993408/U6mEZUmu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5267,
+          "following_count": 633,
+          "like_count": 152869,
+          "listed_count": 26,
+          "media_count": 3692,
+          "tweet_count": 6186
+        },
+        "url": "",
+        "username": "ZocLucis",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

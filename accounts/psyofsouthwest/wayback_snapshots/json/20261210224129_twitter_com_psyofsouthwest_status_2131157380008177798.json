@@ -1,0 +1,425 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130821303053725696"
+      ],
+      "media_source_tweet_id": [
+        "2130821319797383427"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2131157380008177798",
+    "created_at": "2026-12-10T22:41:29.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T23:41:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131157380008177798"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1349320420911063041",
+          "start": 3,
+          "username": "H3HguVGmxTgAAJ7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RvwpMg5jqS",
+          "end": 67,
+          "expanded_url": "https://x.com/H3HguVGmxTgAAJ7/status/2130821319797383427/photo/1",
+          "media_key": "3_2130821303053725696",
+          "start": 44,
+          "url": "https://t.co/RvwpMg5jqS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131157380008177798",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130821303053725696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 90
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130821319797383427",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @H3HguVGmxTgAAJ7: 液タブで初めて描いたDORO\nまだ慣れない… https://t.co/RvwpMg5jqS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1575,
+        "media_key": "3_2130821303053725696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZIyr4BaMAAJfhf.jpg",
+        "width": 1870
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130821303053725696"
+          ],
+          "media_source_tweet_id": [
+            "2130821319797383427"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2131157380008177798",
+        "created_at": "2026-12-10T22:41:29.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T23:41:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131157380008177798"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1349320420911063041",
+              "start": 3,
+              "username": "H3HguVGmxTgAAJ7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RvwpMg5jqS",
+              "end": 67,
+              "expanded_url": "https://x.com/H3HguVGmxTgAAJ7/status/2130821319797383427/photo/1",
+              "media_key": "3_2130821303053725696",
+              "start": 44,
+              "url": "https://t.co/RvwpMg5jqS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131157380008177798",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130821303053725696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 90
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130821319797383427",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @H3HguVGmxTgAAJ7: 液タブで初めて描いたDORO\nまだ慣れない… https://t.co/RvwpMg5jqS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130821303053725696"
+          ]
+        },
+        "author_id": "1349320420911063041",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2130821319797383427",
+        "created_at": "2026-12-10T00:26:06.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T01:26:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130821319797383427"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RvwpMg5jqS",
+              "end": 46,
+              "expanded_url": "https://x.com/H3HguVGmxTgAAJ7/status/2130821319797383427/photo/1",
+              "media_key": "3_2130821303053725696",
+              "start": 23,
+              "url": "https://t.co/RvwpMg5jqS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130821319797383427",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130821303053725696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 4118,
+          "like_count": 509,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "液タブで初めて描いたDORO\nまだ慣れない… https://t.co/RvwpMg5jqS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2131157380008177798",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1636,
+          "following_count": 5052,
+          "like_count": 159500,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15882
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-13T11:40:39.000Z",
+        "description": "DOROとゆっくり実況が好きです　　　　　　　　　　　　　\n6/12?がdoroの誕生日",
+        "id": "1349320420911063041",
+        "is_identity_verified": false,
+        "location": "DORO ISLAND",
+        "most_recent_tweet_id": "2131155312229195992",
+        "name": "ベルドラ",
+        "pinned_tweet_id": "2063956166577987798",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1349320420911063041/1781949455",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089594604350017536/IfIio6VZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 658,
+          "following_count": 108,
+          "like_count": 8079,
+          "listed_count": 2,
+          "media_count": 155,
+          "tweet_count": 4613
+        },
+        "url": "",
+        "username": "H3HguVGmxTgAAJ7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

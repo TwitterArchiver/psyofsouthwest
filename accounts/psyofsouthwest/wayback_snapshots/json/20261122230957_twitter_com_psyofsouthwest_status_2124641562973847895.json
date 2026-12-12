@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123767762975952896"
+      ],
+      "media_source_tweet_id": [
+        "2124216280123359482"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124641562973847895",
+    "created_at": "2026-11-22T23:09:57.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T00:09:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124641562973847895"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 74,
+          "start": 65,
+          "tag": "gugugaga"
+        },
+        {
+          "end": 80,
+          "start": 75,
+          "tag": "doro"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1238039266057261062",
+          "start": 3,
+          "username": "ZocLucis"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ch3FlPePif",
+          "end": 104,
+          "expanded_url": "https://x.com/ZocLucis/status/2124216280123359482/video/1",
+          "media_key": "13_2123767762975952896",
+          "start": 81,
+          "url": "https://t.co/ch3FlPePif"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124641562973847895",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2123767762975952896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124216280123359482",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ZocLucis: Y2K Guga is officially stuck on you like superglue #gugugaga #doro https://t.co/ch3FlPePif"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 94249,
+        "height": 1080,
+        "media_key": "13_2123767762975952896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123767762975952896/img/c_SSlnDq3uiJ77EJ.jpg",
+        "public_metrics": {
+          "view_count": 7805
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123767762975952896/vid/avc1/640x360/iW53FMPBpKZbwayE.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123767762975952896/pl/ubUYzW0jD9Fw96e5.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123767762975952896/vid/avc1/1280x720/rT4ia-loxGRyAsBW.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123767762975952896/vid/avc1/480x270/uKNYM5duBItqhGp8.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123767762975952896/vid/avc1/1920x1080/q13NW9_pog6q18vx.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123767762975952896"
+          ],
+          "media_source_tweet_id": [
+            "2124216280123359482"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124641562973847895",
+        "created_at": "2026-11-22T23:09:57.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T00:09:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124641562973847895"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 74,
+              "start": 65,
+              "tag": "gugugaga"
+            },
+            {
+              "end": 80,
+              "start": 75,
+              "tag": "doro"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1238039266057261062",
+              "start": 3,
+              "username": "ZocLucis"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ch3FlPePif",
+              "end": 104,
+              "expanded_url": "https://x.com/ZocLucis/status/2124216280123359482/video/1",
+              "media_key": "13_2123767762975952896",
+              "start": 81,
+              "url": "https://t.co/ch3FlPePif"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124641562973847895",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123767762975952896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124216280123359482",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ZocLucis: Y2K Guga is officially stuck on you like superglue #gugugaga #doro https://t.co/ch3FlPePif"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123767762975952896"
+          ]
+        },
+        "author_id": "1238039266057261062",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124216280123359482",
+        "created_at": "2026-11-21T19:00:01.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T20:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124216280123359482"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 60,
+              "start": 51,
+              "tag": "gugugaga"
+            },
+            {
+              "end": 66,
+              "start": 61,
+              "tag": "doro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ch3FlPePif",
+              "end": 90,
+              "expanded_url": "https://x.com/ZocLucis/status/2124216280123359482/video/1",
+              "media_key": "13_2123767762975952896",
+              "start": 67,
+              "url": "https://t.co/ch3FlPePif"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124216280123359482",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123767762975952896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 387,
+          "impression_count": 15897,
+          "like_count": 1283,
+          "quote_count": 4,
+          "reply_count": 9,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "Y2K Guga is officially stuck on you like superglue #gugugaga #doro https://t.co/ch3FlPePif"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2124641562973847895",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1638,
+          "following_count": 5019,
+          "like_count": 157119,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15840
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-12T09:49:07.000Z",
+        "description": "nothing is permanent  |  https://t.co/TASX8oy57l",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ZocLucis",
+                "end": 48,
+                "expanded_url": "https://linktr.ee/ZocLucis",
+                "start": 25,
+                "url": "https://t.co/TASX8oy57l"
+              }
+            ]
+          }
+        },
+        "id": "1238039266057261062",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124639060946039104",
+        "name": "Lucis",
+        "pinned_tweet_id": "2089009091922579615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1238039266057261062/1707359519",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1757695084206993408/U6mEZUmu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5166,
+          "following_count": 613,
+          "like_count": 168793,
+          "listed_count": 31,
+          "media_count": 5162,
+          "tweet_count": 7866
+        },
+        "url": "",
+        "username": "ZocLucis",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

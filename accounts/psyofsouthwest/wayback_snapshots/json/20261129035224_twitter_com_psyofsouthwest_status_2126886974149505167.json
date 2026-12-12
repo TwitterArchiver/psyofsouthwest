@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126593166682046464"
+      ],
+      "media_source_tweet_id": [
+        "2126593895740182976"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126886974149505167",
+    "created_at": "2026-11-29T03:52:24.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T04:52:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126886974149505167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2056344589842485248",
+          "start": 3,
+          "username": "wul0123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wfqKM6djPa",
+          "end": 46,
+          "expanded_url": "https://x.com/wul0123/status/2126593895740182976/video/1",
+          "media_key": "13_2126593166682046464",
+          "start": 23,
+          "url": "https://t.co/wfqKM6djPa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126886974149505167",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2126593166682046464"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1711
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126593895740182976",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wul0123: 🐋表演一个各国中枪 https://t.co/wfqKM6djPa"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26958,
+        "height": 836,
+        "media_key": "13_2126593166682046464",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126593166682046464/img/47ArceD3aFIPSzx1.jpg",
+        "public_metrics": {
+          "view_count": 647898
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126593166682046464/vid/avc1/480x360/YRtjr9Svskv8qSKZ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126593166682046464/vid/avc1/1116x836/0B9UC_1MdP_xPAVd.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126593166682046464/vid/avc1/360x270/ggQbU1UIYsSjqGYU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126593166682046464/vid/avc1/960x720/s9Fl4Hv6TNHLPLD1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126593166682046464/pl/wYPEBSr_njCSSdvh.m3u8?v=f87"
+          }
+        ],
+        "width": 1116
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126593166682046464"
+          ],
+          "media_source_tweet_id": [
+            "2126593895740182976"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126886974149505167",
+        "created_at": "2026-11-29T03:52:24.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T04:52:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126886974149505167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2056344589842485248",
+              "start": 3,
+              "username": "wul0123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wfqKM6djPa",
+              "end": 46,
+              "expanded_url": "https://x.com/wul0123/status/2126593895740182976/video/1",
+              "media_key": "13_2126593166682046464",
+              "start": 23,
+              "url": "https://t.co/wfqKM6djPa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126886974149505167",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126593166682046464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1711
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126593895740182976",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wul0123: 🐋表演一个各国中枪 https://t.co/wfqKM6djPa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126593166682046464"
+          ]
+        },
+        "author_id": "2056344589842485248",
+        "conversation_id": "2126593895740182976",
+        "created_at": "2026-11-28T08:27:49.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:27:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126593895740182976"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wfqKM6djPa",
+              "end": 33,
+              "expanded_url": "https://x.com/wul0123/status/2126593895740182976/video/1",
+              "media_key": "13_2126593166682046464",
+              "start": 10,
+              "url": "https://t.co/wfqKM6djPa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126593895740182976",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126593166682046464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3519,
+          "impression_count": 1105843,
+          "like_count": 16392,
+          "quote_count": 119,
+          "reply_count": 153,
+          "retweet_count": 1711
+        },
+        "reply_settings": "everyone",
+        "text": "🐋表演一个各国中枪 https://t.co/wfqKM6djPa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2126886974149505167",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1635,
+          "following_count": 5048,
+          "like_count": 159013,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15868
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-18T12:02:24.000Z",
+        "description": "Video Creator. \nI respect original creators.\nFor credits, collaborations, or copyright inquiries, please contact me via DM.",
+        "id": "2056344589842485248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126882692323250496",
+        "name": "Luminas",
+        "pinned_tweet_id": "2116860768658620417",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056344589842485248/1789709156",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088892436332625921/G58IvgHl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2970,
+          "following_count": 2498,
+          "like_count": 3190,
+          "listed_count": 5,
+          "media_count": 215,
+          "tweet_count": 1507
+        },
+        "url": "",
+        "username": "wul0123",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130675514394476544"
+      ],
+      "media_source_tweet_id": [
+        "2130675526406898100"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Types of sports, like soccer and basketball",
+          "id": "11",
+          "name": "Sport"
+        },
+        "entity": {
+          "description": "Sumo",
+          "id": "1067865481573355520",
+          "name": "Sumo"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sports",
+          "id": "847900493514891265",
+          "name": "Sports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Fighting",
+          "id": "1047520229192912896",
+          "name": "Combat sports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sumo",
+          "id": "1067865481573355520",
+          "name": "Sumo"
+        }
+      }
+    ],
+    "conversation_id": "2131160920474714464",
+    "created_at": "2026-12-10T22:55:33.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T23:55:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131160920474714464"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 35,
+          "tag": "NIKKE"
+        },
+        {
+          "end": 54,
+          "start": 42,
+          "tag": "NIKKEfanart"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1979062764472799232",
+          "start": 3,
+          "username": "simobenoji"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GMZNzSzPvd",
+          "end": 78,
+          "expanded_url": "https://x.com/simobenoji/status/2130675526406898100/photo/1",
+          "media_key": "3_2130675514394476544",
+          "start": 55,
+          "url": "https://t.co/GMZNzSzPvd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131160920474714464",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130675514394476544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130675526406898100",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @simobenoji: DOROとマーモットの手押し相撲です\n#NIKKE\n#NIKKEfanart https://t.co/GMZNzSzPvd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2130675514394476544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGuF28bAAArm1x.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130675514394476544"
+          ],
+          "media_source_tweet_id": [
+            "2130675526406898100"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "description": "Sumo",
+              "id": "1067865481573355520",
+              "name": "Sumo"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Fighting",
+              "id": "1047520229192912896",
+              "name": "Combat sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sumo",
+              "id": "1067865481573355520",
+              "name": "Sumo"
+            }
+          }
+        ],
+        "conversation_id": "2131160920474714464",
+        "created_at": "2026-12-10T22:55:33.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T23:55:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131160920474714464"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 35,
+              "tag": "NIKKE"
+            },
+            {
+              "end": 54,
+              "start": 42,
+              "tag": "NIKKEfanart"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1979062764472799232",
+              "start": 3,
+              "username": "simobenoji"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GMZNzSzPvd",
+              "end": 78,
+              "expanded_url": "https://x.com/simobenoji/status/2130675526406898100/photo/1",
+              "media_key": "3_2130675514394476544",
+              "start": 55,
+              "url": "https://t.co/GMZNzSzPvd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131160920474714464",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130675514394476544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130675526406898100",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @simobenoji: DOROとマーモットの手押し相撲です\n#NIKKE\n#NIKKEfanart https://t.co/GMZNzSzPvd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130675514394476544"
+          ]
+        },
+        "author_id": "1979062764472799232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "description": "Sumo",
+              "id": "1067865481573355520",
+              "name": "Sumo"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Fighting",
+              "id": "1047520229192912896",
+              "name": "Combat sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sumo",
+              "id": "1067865481573355520",
+              "name": "Sumo"
+            }
+          }
+        ],
+        "conversation_id": "2130675526406898100",
+        "created_at": "2026-12-09T14:46:46.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:46:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130675526406898100"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 19,
+              "tag": "NIKKE"
+            },
+            {
+              "end": 38,
+              "start": 26,
+              "tag": "NIKKEfanart"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GMZNzSzPvd",
+              "end": 62,
+              "expanded_url": "https://x.com/simobenoji/status/2130675526406898100/photo/1",
+              "media_key": "3_2130675514394476544",
+              "start": 39,
+              "url": "https://t.co/GMZNzSzPvd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130675526406898100",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130675514394476544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 3440,
+          "like_count": 358,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "DOROとマーモットの手押し相撲です\n#NIKKE\n#NIKKEfanart https://t.co/GMZNzSzPvd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2131160920474714464",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1636,
+          "following_count": 5054,
+          "like_count": 159533,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15883
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-17T05:53:08.000Z",
+        "description": "ルドミラさん❄️♨️︎🤍💙 色んなニケちゃん好き\nサークル【しゅしゅぶらんしゅ】メンバー \nノリと勢いで生きてる。無言フォロー失礼します！\nAI学習❌AIイラスト見かけたらリムorブロします",
+        "id": "1979062764472799232",
+        "is_identity_verified": false,
+        "location": "雪見温泉♨️",
+        "most_recent_tweet_id": "2131157028643254720",
+        "name": "まふっ@NIKKE垢",
+        "pinned_tweet_id": "2102011719014830537",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979062764472799232/1777871292",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997507167201746944/sIFBG20N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 387,
+          "following_count": 456,
+          "like_count": 17559,
+          "listed_count": 7,
+          "media_count": 385,
+          "tweet_count": 12277
+        },
+        "url": "",
+        "username": "simobenoji",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

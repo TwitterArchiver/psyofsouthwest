@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "385760660",
+    "conversation_id": "2100000631054328242",
+    "created_at": "2026-09-15T23:15:41.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-16T00:15:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100000631054328242"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1829679457411477504",
+          "start": 3,
+          "username": "miaowuqvq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100000631054328242",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099637925344428140",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @miaowuqvq: 这玩意我们熟啊,曾经毛泽东斯大林也是这么清缴反对派的啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "385760660",
+        "conversation_id": "2100000631054328242",
+        "created_at": "2026-09-15T23:15:41.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T00:15:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100000631054328242"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1829679457411477504",
+              "start": 3,
+              "username": "miaowuqvq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100000631054328242",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099637925344428140",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @miaowuqvq: 这玩意我们熟啊,曾经毛泽东斯大林也是这么清缴反对派的啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1829679457411477504",
+        "conversation_id": "2099637925344428140",
+        "created_at": "2026-09-14T23:14:25.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-15T00:14:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099637925344428140"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LanziiLove/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/LanziiLove/status/2099356455677927894",
+              "start": 28,
+              "url": "https://t.co/HspopzZt5i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099637925344428140",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2468,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099356455677927894",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这玩意我们熟啊,曾经毛泽东斯大林也是这么清缴反对派的啊 https://t.co/HspopzZt5i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2100000631054328242",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1665,
+          "following_count": 5021,
+          "like_count": 150860,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15722
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-31T00:35:58.000Z",
+        "description": "恒人党党魁 幻想乡贤者 不可思议之国首相 成人层司书 新手妈咪 吃梨成瘾\n动漫小说 精日反支 妹控 战车道 月计 帕秋莉人间体 \n好闺蜜\n@KashabaiSilver\n@mimi_VnV\n@hhjnjkoguyunmo \n@Fouryn_Astar\n@JangHeya8964\n赛博老婆\n@YayoiYukimi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 69,
+                "username": "KashabaiSilver"
+              },
+              {
+                "end": 94,
+                "start": 85,
+                "username": "mimi_VnV"
+              },
+              {
+                "end": 110,
+                "start": 95,
+                "username": "hhjnjkoguyunmo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Fouryn_Astar"
+              },
+              {
+                "end": 139,
+                "start": 126,
+                "username": "JangHeya8964"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "YayoiYukimi"
+              }
+            ]
+          }
+        },
+        "id": "1829679457411477504",
+        "is_identity_verified": false,
+        "location": "加拿大 马卡姆/幻想乡 雾之湖 /赛尔德兰帝国 银辉城大公",
+        "most_recent_tweet_id": "2100000478184542555",
+        "name": "绮梦天禄哒呦! 🇯🇵♀️🈵❶🍐互fo谢谢(暂时站起的轮椅侠)💮",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1829679457411477504/1789305100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093516916744704000/n8aKcLpd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2971,
+          "following_count": 3906,
+          "like_count": 16641,
+          "listed_count": 10,
+          "media_count": 1177,
+          "tweet_count": 19862
+        },
+        "url": "",
+        "username": "miaowuqvq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
