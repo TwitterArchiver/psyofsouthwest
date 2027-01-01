@@ -1,0 +1,669 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135039183114907648"
+      ],
+      "media_source_tweet_id": [
+        "2135039989343994312"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Christmas for all years.",
+          "id": "1250078501849280512",
+          "name": "Christmas"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1853510897634873344",
+          "name": "Christmas 2024"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Christmas for all years.",
+          "id": "1250078501849280512",
+          "name": "Christmas"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "id": "1853510897634873344",
+          "name": "Christmas 2024"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Holidays",
+          "id": "847548225712119808",
+          "name": "Holidays"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Christmas for all years.",
+          "id": "1250078501849280512",
+          "name": "Christmas"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291095284756357120",
+          "name": "Cultural events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1853510897634873344",
+          "name": "Christmas 2024"
+        }
+      }
+    ],
+    "conversation_id": "2135158833844514928",
+    "created_at": "2026-12-21T23:41:49.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T00:41:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135158833844514928"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 81,
+          "start": 75,
+          "tag": "NIKKE"
+        },
+        {
+          "end": 87,
+          "start": 82,
+          "tag": "Doro"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1709501913832820736",
+          "start": 3,
+          "username": "neko_kyo_1030"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/U4dj5UmDqv",
+          "end": 111,
+          "expanded_url": "https://x.com/neko_kyo_1030/status/2135039989343994312/photo/1",
+          "media_key": "3_2135039183114907648",
+          "start": 88,
+          "url": "https://t.co/U4dj5UmDqv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135158833844514928",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2135039183114907648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 124
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135039989343994312",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @neko_kyo_1030: Doroサンタさんは太り気味なのか、煙突に引っかかってしまったようです💦\nそしてダイエットを決意するのでした✨\n#NIKKE #Doro https://t.co/U4dj5UmDqv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 559,
+        "media_key": "3_2135039183114907648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEu0zsasAA3fmb.jpg",
+        "width": 566
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135039183114907648"
+          ],
+          "media_source_tweet_id": [
+            "2135039989343994312"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          }
+        ],
+        "conversation_id": "2135158833844514928",
+        "created_at": "2026-12-21T23:41:49.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T00:41:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135158833844514928"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 81,
+              "start": 75,
+              "tag": "NIKKE"
+            },
+            {
+              "end": 87,
+              "start": 82,
+              "tag": "Doro"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1709501913832820736",
+              "start": 3,
+              "username": "neko_kyo_1030"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/U4dj5UmDqv",
+              "end": 111,
+              "expanded_url": "https://x.com/neko_kyo_1030/status/2135039989343994312/photo/1",
+              "media_key": "3_2135039183114907648",
+              "start": 88,
+              "url": "https://t.co/U4dj5UmDqv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135158833844514928",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2135039183114907648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 124
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135039989343994312",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @neko_kyo_1030: Doroサンタさんは太り気味なのか、煙突に引っかかってしまったようです💦\nそしてダイエットを決意するのでした✨\n#NIKKE #Doro https://t.co/U4dj5UmDqv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135039183114907648"
+          ]
+        },
+        "author_id": "1709501913832820736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          }
+        ],
+        "conversation_id": "2135039989343994312",
+        "created_at": "2026-12-21T15:49:35.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T16:49:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135039989343994312"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 62,
+              "start": 56,
+              "tag": "NIKKE"
+            },
+            {
+              "end": 68,
+              "start": 63,
+              "tag": "Doro"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/U4dj5UmDqv",
+              "end": 92,
+              "expanded_url": "https://x.com/neko_kyo_1030/status/2135039989343994312/photo/1",
+              "media_key": "3_2135039183114907648",
+              "start": 69,
+              "url": "https://t.co/U4dj5UmDqv"
+            },
+            {
+              "display_url": "x.com/neko_kyo_1030/…",
+              "end": 116,
+              "expanded_url": "https://twitter.com/neko_kyo_1030/status/2134895728527126852",
+              "start": 93,
+              "url": "https://t.co/C3n6kwkEv7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135039989343994312",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2135039183114907648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 3768,
+          "like_count": 955,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 124
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134895728527126852",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Doroサンタさんは太り気味なのか、煙突に引っかかってしまったようです💦\nそしてダイエットを決意するのでした✨\n#NIKKE #Doro https://t.co/U4dj5UmDqv https://t.co/C3n6kwkEv7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2135158833844514928",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1636,
+          "following_count": 5076,
+          "like_count": 159971,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15891
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-04T09:35:03.000Z",
+        "description": "NIKKEとポケモンが大好きな姉弟\n保護猫の姿をした猫型ラプチャー4匹にアジトを侵攻されてます。\n\nBOOTH→https://t.co/vNPmqB3Kum\nSkeb→https://t.co/xXXt7jJ7MR\n猫アカウント→https://t.co/7x6P8cuFPO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "neko-kyo-1030.booth.pm",
+                "end": 79,
+                "expanded_url": "https://neko-kyo-1030.booth.pm/",
+                "start": 56,
+                "url": "https://t.co/vNPmqB3Kum"
+              },
+              {
+                "display_url": "skeb.jp/@neko_kyo_1030",
+                "end": 108,
+                "expanded_url": "https://skeb.jp/@neko_kyo_1030",
+                "start": 85,
+                "url": "https://t.co/xXXt7jJ7MR"
+              },
+              {
+                "display_url": "x.com/neko_kyo_house",
+                "end": 139,
+                "expanded_url": "https://x.com/neko_kyo_house",
+                "start": 116,
+                "url": "https://t.co/7x6P8cuFPO"
+              }
+            ]
+          }
+        },
+        "id": "1709501913832820736",
+        "is_identity_verified": false,
+        "location": "ソルジャーE.Gのゴーグルの中",
+        "most_recent_tweet_id": "2135039989343994312",
+        "name": "ネコーキョー🦖🐋",
+        "pinned_tweet_id": "2008490293885333703",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1709501913832820736/1782544657",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1718843006953127936/FFiNlVV6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7496,
+          "following_count": 638,
+          "like_count": 59530,
+          "listed_count": 33,
+          "media_count": 897,
+          "tweet_count": 8978
+        },
+        "url": "",
+        "username": "neko_kyo_1030",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

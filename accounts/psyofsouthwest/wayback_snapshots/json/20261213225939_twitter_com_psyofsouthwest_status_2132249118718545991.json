@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132115506912223232"
+      ],
+      "media_source_tweet_id": [
+        "2132115531281121584"
+      ]
+    },
+    "author_id": "385760660",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132249118718545991",
+    "created_at": "2026-12-13T22:59:39.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T23:59:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132249118718545991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2074824767060733953",
+          "start": 3,
+          "username": "OhAlkaQAQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FmaMFfPYdf",
+          "end": 58,
+          "expanded_url": "https://x.com/OhAlkaQAQ/status/2132115531281121584/photo/1",
+          "media_key": "3_2132115506912223232",
+          "start": 35,
+          "url": "https://t.co/FmaMFfPYdf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132249118718545991",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132115506912223232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132115531281121584",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @OhAlkaQAQ: 你们药圈也是完球了，反正我基本不磕药了 https://t.co/FmaMFfPYdf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3200,
+        "media_key": "3_2132115506912223232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbLwdGa4AAfgB4.jpg",
+        "width": 1440
+      },
+      {
+        "height": 3200,
+        "media_key": "3_2132115518077521920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbLxGsb0AAycwM.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132115506912223232"
+          ],
+          "media_source_tweet_id": [
+            "2132115531281121584"
+          ]
+        },
+        "author_id": "385760660",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132249118718545991",
+        "created_at": "2026-12-13T22:59:39.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T23:59:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132249118718545991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2074824767060733953",
+              "start": 3,
+              "username": "OhAlkaQAQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FmaMFfPYdf",
+              "end": 58,
+              "expanded_url": "https://x.com/OhAlkaQAQ/status/2132115531281121584/photo/1",
+              "media_key": "3_2132115506912223232",
+              "start": 35,
+              "url": "https://t.co/FmaMFfPYdf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132249118718545991",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132115506912223232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132115531281121584",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @OhAlkaQAQ: 你们药圈也是完球了，反正我基本不磕药了 https://t.co/FmaMFfPYdf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132115506912223232",
+            "3_2132115518077521920"
+          ]
+        },
+        "author_id": "2074824767060733953",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132115531281121584",
+        "created_at": "2026-12-13T14:08:50.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T15:08:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132115531281121584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FmaMFfPYdf",
+              "end": 43,
+              "expanded_url": "https://x.com/OhAlkaQAQ/status/2132115531281121584/photo/1",
+              "media_key": "3_2132115506912223232",
+              "start": 20,
+              "url": "https://t.co/FmaMFfPYdf"
+            },
+            {
+              "display_url": "pic.x.com/FmaMFfPYdf",
+              "end": 43,
+              "expanded_url": "https://x.com/OhAlkaQAQ/status/2132115531281121584/photo/2",
+              "media_key": "3_2132115518077521920",
+              "start": 20,
+              "url": "https://t.co/FmaMFfPYdf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132115531281121584",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132115506912223232"
+          },
+          {
+            "media_key": "3_2132115518077521920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3989,
+          "like_count": 50,
+          "quote_count": 3,
+          "reply_count": 7,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "你们药圈也是完球了，反正我基本不磕药了 https://t.co/FmaMFfPYdf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T02:34:45.000Z",
+        "description": "自杀可以是终极的回避，\n也可以是看清自己的试炼。\nDoro轰炸机。喜欢心理。",
+        "id": "385760660",
+        "is_identity_verified": false,
+        "location": "赫歇城中区圣武巷33号",
+        "most_recent_tweet_id": "2132249118718545991",
+        "name": "拱北靠北",
+        "pinned_tweet_id": "1868779309206225163",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385760660/1685929728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009567576704352256/8C1vgjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1633,
+          "following_count": 5050,
+          "like_count": 159522,
+          "listed_count": 2,
+          "media_count": 459,
+          "tweet_count": 15885
+        },
+        "url": "",
+        "username": "psyofsouthwest",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T11:56:55.000Z",
+        "description": "不割手/不再od/不见证\n07年 ISFJ 5w4 MTF  MTX？ 暂无证 🍥2026,6,29  身高166,体重57kg\n重焦重郁\n什么都会点的技术宅\n主要分享日常什么的\n意识流发推梦到什么发什么\n回所有欢迎互fo\n现实中好朋友@acnekot非线下@tkzciobea0最好的姐姐@WhenDreamEnds",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 118,
+                "username": "acnekot"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "tkzciobea0"
+              },
+              {
+                "end": 159,
+                "start": 145,
+                "username": "WhenDreamEnds"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "engrave.xin",
+                "end": 23,
+                "expanded_url": "http://engrave.xin",
+                "start": 0,
+                "url": "https://t.co/72mDRYELI2"
+              }
+            ]
+          }
+        },
+        "id": "2074824767060733953",
+        "is_identity_verified": false,
+        "location": "CN_广东梅州_喜欢到处窜_出现在了你的时间线",
+        "most_recent_tweet_id": "2132239554514157835",
+        "name": "氢氧根OhhAlka🍥🏳‍⚧",
+        "pinned_tweet_id": "2118594173750374767",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074824767060733953/1793626601",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104229888165298176/OveLvVE0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1292,
+          "following_count": 1300,
+          "like_count": 91,
+          "listed_count": 0,
+          "media_count": 152,
+          "tweet_count": 416
+        },
+        "url": "https://t.co/72mDRYELI2",
+        "username": "OhAlkaQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
